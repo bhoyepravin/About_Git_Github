@@ -43,3 +43,14 @@ git merge dev
 git push origin prod
 
 ```
+
+
+
+``` 
+# If push big size folder 
+git reset --soft origin/dev
+git rm --cached LRG_website/out.zip
+git status
+git commit -m "update hero fix, sitemap and robots"
+git push origin dev
+```
